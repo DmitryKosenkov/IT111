@@ -1,0 +1,31 @@
+.crimson {
+    color: crimson;
+}
+
+.green-team {
+    color: green;
+}
+
+.maize {
+    color: #ffcb05;
+}
+
+.red-team {
+    color: red;
+}
+
+.burnt-orange {
+    color:orange
+ }
+
+#yesButton {
+    width: 100px;
+    background-color:green;
+    color:white
+ }
+
+#noButton {
+    width: 100px;
+    background-color:red;
+    color:white
+}
